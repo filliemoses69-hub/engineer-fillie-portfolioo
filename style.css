@@ -428,5 +428,6 @@ button:hover,
 }
 
 section {
-    animation: fadeIn 1s ease-in-out;
+section {
+    animation: fadeIn 2s ease-in-out;
 }
